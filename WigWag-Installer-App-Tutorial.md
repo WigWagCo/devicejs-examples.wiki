@@ -32,24 +32,11 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
   - Home
   - Feed
 <p align="left">
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="200" height="350">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="200" height="350" />
 </p>
 <p align="middle">
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="200" height="350">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="200" height="350" />
 </p>
 <p align="right">
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="200" height="350">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="200" height="350" />
 </p>
-<div id="banner">
-    <div class="inline-block">
-        <img src ="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png">
-    </div>
-
-    <div class="inline-block">
-        <img src ="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png">
-    </div>
-
-    <div class="inline-block">
-        <img src ="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png">
-    </div>
-</div>
