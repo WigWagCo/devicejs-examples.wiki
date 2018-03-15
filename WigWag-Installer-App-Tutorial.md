@@ -6,3 +6,4 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login_screen.png" alt="alt text" width="250" height="400">
 </p>
+- 
