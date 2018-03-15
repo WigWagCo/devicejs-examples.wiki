@@ -1,1 +1,2 @@
-<h1>Hey</h1>
+`Download App`
+1. Click on this <a href="https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK_v1.0.2.apk") to download the app on your Android phone. The camera support is not yet in iOS, if you want iOS build please email me at ygoyal@wigwag.com your apple id email address and will send you via testflight.
