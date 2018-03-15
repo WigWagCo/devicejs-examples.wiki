@@ -7,13 +7,27 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login_screen.png" alt="alt text" width="250" height="400">
 </p>
 
-- select cloud first
+- Select cloud first
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="250" height="400">
 </p>
 
-- fill your login credential and login
+- Fill your login credential and login
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/Login_screen_with_cred.png" alt="alt text" width="250" height="400">
 </p>
 
+- Select an account
+<p align="middle">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/account.png" alt="alt text" width="250" height="400">
+</p>
+
+- Select your siten
+<p align="middle">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/site.png" alt="alt text" width="250" height="400">
+</p>
+
+- now you are in the app, here you will see three tab
+  - Dashboard
+  - Home
+  - Feed
