@@ -31,3 +31,12 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
   - Dashboard
   - Home
   - Feed
+<p align="left">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="250" height="400">
+</p>
+<p align="middle">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="250" height="400">
+</p>
+<p align="right">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="250" height="400">
+</p>
