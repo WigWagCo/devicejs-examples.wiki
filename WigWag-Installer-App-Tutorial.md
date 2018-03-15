@@ -32,11 +32,11 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
   - Home
   - Feed
 
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/dashboard.png" alt="alt text" width="200" height="350"/>
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/dashboard.png" alt="alt text" width="250" height="400"/>
 
 
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/home.png" alt="alt text" width="200" height="350"/>
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/home.png" alt="alt text" width="250" height="400"/>
 
 
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/feed.png" alt="alt text" width="200" height="350"/>
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/feed.png" alt="alt text" width="250" height="400"/>
 
