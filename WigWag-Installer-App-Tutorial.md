@@ -1,12 +1,39 @@
-1. Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK_v1.0.2.apk) to download the app on your Android phone. The camera support is not yet in iOS, if you want iOS build please email me at ygoyal@wigwag.com your apple id email address and will send you via testflight.
-![login n](https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login_screen.png =250x250)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</head>
+<body>
 
-<h2>Hey YA</h2>
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login_screen.png" alt="alt text" width="250" height="auto">
+<div class="jumbotron text-center">
+  <h1>My First Bootstrap Page</h1>
+  <p>Resize this responsive page to see the effect!</p> 
+</div>
+  
+<div class="container">
+  <div class="row">
+    <div class="col-sm-4">
+      <h3>Column 1</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+    </div>
+    <div class="col-sm-4">
+      <h3>Column 2</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+    </div>
+    <div class="col-sm-4">
+      <h3>Column 3</h3>        
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+    </div>
+  </div>
+</div>
 
-2. Click on "Select a Cloud" and choose- https://devcloud.wigwag.io
-![cloud screen](https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png)
-3. Use your account login credentials. 
-![account screen](https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/account.png)
-![site screen](https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/site.png)
-4. Camera feed is password protected so to login you will need credentials. 
+</body>
+</html>
