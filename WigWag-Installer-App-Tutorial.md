@@ -11,3 +11,9 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/cloud.png" alt="alt text" width="250" height="400">
 </p>
+
+- fill your login credential and login
+<p align="middle">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/Login_screen_with_cred.png" alt="alt text" width="250" height="400">
+</p>
+
