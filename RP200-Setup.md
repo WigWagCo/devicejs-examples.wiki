@@ -1,7 +1,7 @@
 RP200 setup have following step by step process.
 1. BACNET interfacing
 2. MODBUS interfacing
-3. Insert etgernet
+3. Insert ethernet
 4. Insert power
 5. Complete setup
 
