@@ -4,6 +4,7 @@ RP200 setup have following step by step process.
 3. Insert ethernet
 4. Insert power
 5. Complete setup
+here we will setup `IMOD6` as a `MODBUS` device and `THERMOSTAT` as a `BACNET` device
 
 ## BACNET interfacing
 bacnet is always connected to lower one port of RS485 to RP200. you can see this is the image
