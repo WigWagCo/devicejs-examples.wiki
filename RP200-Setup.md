@@ -1,2 +1,9 @@
-# SETUP RP200
+## BACNET interfacing
 
+## MODBUS interfacing
+
+## ETHERNET 
+
+## POWER
+
+## COMPLETE
