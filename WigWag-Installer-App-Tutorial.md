@@ -4,7 +4,7 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
 ## Use Instruction
 - After downloading the app just open the app. it will open up a login screen.
 <p align="middle">
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login_screen.png" alt="alt text" width="250" height="400">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login.png" alt="alt text" width="250" height="400">
 </p>
 
 - Select cloud first
@@ -14,7 +14,7 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
 
 - Fill your login credential and login
 <p align="middle">
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/Login_screen_with_cred.png" alt="alt text" width="250" height="400">
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/login_with_crd.png" alt="alt text" width="250" height="400">
 </p>
 
 - Select an account
@@ -32,7 +32,7 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
   - Home
   - Feed
 
-<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/dashboard.png" alt="alt text" width="200" height="350"/>
+<img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/DashBoard.png" alt="alt text" width="200" height="350"/>
 
 
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/home.png" alt="alt text" width="200" height="350"/>
