@@ -1,3 +1,10 @@
+RP200 setup have following step by step process.
+1. BACNET interfacing
+2. MODBUS interfacing
+3. Insert etgernet
+4. Insert power
+5. Complete setup
+
 ## BACNET interfacing
 bacnet is always connected to lower one port of RS485 to RP200. you can see this is the image
 <p align="middle">
@@ -10,13 +17,13 @@ modbus always connected upper one port of the RS485 to RP200. check it in the fo
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/RP200-screenshot/modbus.JPG" alt="alt text" width="500" height="350">
 </p> 
 
-## ETHERNET 
+## Insert ethernet 
 connect Ethernet to the Ethernet port of RP200 .
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/RP200-screenshot/ethernet.JPG" alt="alt text" width="500" height="350">
 </p>
 
-## POWER
+## Insert power
 connect power to it.
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/RP200-screenshot/power.JPG" alt="alt text" width="500" height="350">
