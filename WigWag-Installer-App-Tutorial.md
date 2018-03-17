@@ -22,7 +22,7 @@ Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/account.png" alt="alt text" width="250" height="400">
 </p>
 
-- Select your siten
+- Select your site
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/mobile-app-screenshots/site.png" alt="alt text" width="250" height="400">
 </p>
