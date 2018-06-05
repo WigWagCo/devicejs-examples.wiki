@@ -36,3 +36,5 @@ wait for the led to be solid blue
 <p align="middle">
 <img src="https://github.com/WigWagCo/devicejs-examples/blob/master/RP200-screenshot/fullSetup.JPG" alt="alt text" width="500" height="350">
 </p>
+
+## Test that I can edit and push from remote repo ##
