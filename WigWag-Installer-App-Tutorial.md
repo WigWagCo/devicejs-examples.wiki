@@ -2,7 +2,6 @@
 This guide assumes an RP200 is fully booted, connected to a known working network, and has devices available to configure.
 
 ## Download App
-<Update the links for the mobile applications> 
 Click on this [link](https://code.wigwag.com/EnterpriseAPKs/WigWag_Installer_APK_v1.0.2.apk) to download the app on your Android phone. The camera support is not yet in iOS, if you want iOS build please email me at ygoyal@wigwag.com your apple id email address and will send you via testflight.
 
 ## Use Instruction
